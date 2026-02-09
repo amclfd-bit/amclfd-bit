@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I'm Ángel Martínez
 
-<!--
-**amclfd-bit/amclfd-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Data Analyst focused on turning raw data into reliable performance insights.
 
-Here are some ideas to get you started:
+I work with **SQL, Excel, Python, and BI tools** to clean, validate, analyze, and visualize data from multiple sources, helping teams understand what is happening, why it happens, and how to improve results.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 What I do
+- Data validation, cleaning & QA (ETL, EDA)
+- Performance metrics & business analysis
+- SQL analytics (CTEs, window functions)
+- Excel modeling & reporting
+- Python (pandas, numpy, matplotlib)
+- Dashboarding & data visualization
+- Insight communication & storytelling
+
+## 📂 Featured Projects
+- 🏠 **Real Estate Market Analytics**  
+  Analysis of 1,000+ properties to optimize time-on-market and support investment decisions.  
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/angelmartinezc
